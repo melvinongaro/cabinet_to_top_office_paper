@@ -1,0 +1,25 @@
+Portfolio,Scale,Subtypes compared,χ²,df,p,Holm p,Bonferroni p
+Finance,Risk ratio,All five subtypes,2.24,4,.692,1.000,1.000
+"",Risk ratio,Three democratic subtypes,1.40,2,.498,1.000,1.000
+"",Risk ratio,Parliamentary vs. presidential,0.54,1,.464,1.000,1.000
+"",Percentage points,All five subtypes,24.74,4,< .001,.001,.001
+"",Percentage points,Three democratic subtypes,12.94,2,.002,.031,.037
+"",Percentage points,Parliamentary vs. presidential,10.48,1,.001,.025,.029
+Defence,Risk ratio,All five subtypes,39.62,4,< .001,< .001,< .001
+"",Risk ratio,Three democratic subtypes,7.51,2,.023,.374,.561
+"",Risk ratio,Parliamentary vs. presidential,7.03,1,.008,.152,.192
+"",Percentage points,All five subtypes,30.52,4,< .001,< .001,< .001
+"",Percentage points,Three democratic subtypes,7.82,2,.020,.340,.480
+"",Percentage points,Parliamentary vs. presidential,6.70,1,.010,.174,.232
+Foreign Affairs,Risk ratio,All five subtypes,0.22,4,.994,1.000,1.000
+"",Risk ratio,Three democratic subtypes,0.01,2,.997,1.000,1.000
+"",Risk ratio,Parliamentary vs. presidential,0.00,1,1.000,1.000,1.000
+"",Percentage points,All five subtypes,9.90,4,.042,.591,1.000
+"",Percentage points,Three democratic subtypes,2.96,2,.227,1.000,1.000
+"",Percentage points,Parliamentary vs. presidential,2.92,1,.088,1.000,1.000
+Interior,Risk ratio,All five subtypes,10.57,4,.032,.478,.764
+"",Risk ratio,Three democratic subtypes,0.61,2,.738,1.000,1.000
+"",Risk ratio,Parliamentary vs. presidential,0.43,1,.514,1.000,1.000
+"",Percentage points,All five subtypes,5.80,4,.214,1.000,1.000
+"",Percentage points,Three democratic subtypes,1.02,2,.602,1.000,1.000
+"",Percentage points,Parliamentary vs. presidential,0.49,1,.483,1.000,1.000

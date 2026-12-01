@@ -1,0 +1,15 @@
+spec,status,n,events,finance_pp_excludes_zero,finance_pp_p,defence_pp_excludes_zero,finance_rr_interval_contains_1,defence_rr_interval_below_1,has_pooled_h1
+Main: 15 years,figure4,62755,844,TRUE,4.51477568761405e-05,TRUE,TRUE,TRUE,TRUE
+10-year horizon,figure4,71399,699,TRUE,5.0769200170997e-05,TRUE,TRUE,TRUE,TRUE
+5-year horizon,figure4,81245,460,TRUE,2.38933069089953e-05,TRUE,TRUE,TRUE,TRUE
+Excl. persons present in first covered year,figure4,57692,750,TRUE,0.000550355954849202,TRUE,TRUE,TRUE,TRUE
+Rotating presidencies included,figure4,63031,909,TRUE,1.92844607640463e-05,TRUE,TRUE,TRUE,TRUE
+Reference: all other portfolios,figure4,62755,844,TRUE,3.65642823283441e-05,TRUE,TRUE,TRUE,FALSE
+Reference: median other medium-prestige category,figure4,62755,844,TRUE,6.54889885276511e-06,TRUE,TRUE,TRUE,FALSE
++ leadership turnover in 10 years before entry,figure4,62755,844,TRUE,5.82078520645624e-05,TRUE,TRUE,TRUE,TRUE
+Age + age² (countries with ≥ 90% of birth years),figure4,19043,465,FALSE,0.0859313915058491,TRUE,TRUE,TRUE,TRUE
+"Same 56 countries, no age",companion,19043,465,FALSE,0.136710499635878,TRUE,TRUE,TRUE,TRUE
+No controls,figure4,62755,844,TRUE,4.7202198382168e-05,TRUE,TRUE,TRUE,TRUE
+Person weights (1/k portfolios),figure4,62755,844,TRUE,0.00148412924756625,TRUE,TRUE,TRUE,TRUE
+Equal country weights,figure4,62755,844,TRUE,9.08923205236167e-05,TRUE,TRUE,TRUE,TRUE
+Country fixed effects,figure4,51659,844,TRUE,0.0277092516884119,TRUE,TRUE,TRUE,TRUE

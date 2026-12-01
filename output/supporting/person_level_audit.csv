@@ -1,0 +1,9 @@
+item,value
+main sample: people,33768
+main sample: future leaders (accession rows),419
+person-level model: people (rows),33740
+person-level model: accessions,363
+people of the main sample dropped (first-portfolio row fails a sample rule),28
+future leaders dropped (first-portfolio row fails a sample rule),1
+future leaders kept who accede more than 15 years after their first portfolio,55
+future leaders counted as accessions in both designs,363

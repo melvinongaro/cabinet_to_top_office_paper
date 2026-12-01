@@ -1,0 +1,22 @@
+item,value
+main_specification,"full-rank portfolio holders (flag or core classification), rotating presidencies excluded"
+entry_years_considered,1966-2025
+entry_cohorts,1966-2010
+analytic_rows,62755
+analytic_persons,33768
+analytic_countries,171
+accession_rows,844
+future_leaders,419
+share_rows_democracy,0.458290176081587
+share_left_censored_rows,0.0806788303720819
+share_died_without_accession,0.0769181738506892
+share_female,0.0783523225241017
+share_age_missing,0.37243247549996
+mean_portfolios_per_person,1.85841625207297
+share_persons_multi_portfolio,0.466388296612177
+regime_category_counts.Civilian dictatorship,15807
+regime_category_counts.Military dictatorship,15032
+regime_category_counts.Mixed democratic,7710
+regime_category_counts.Parliamentary democracy,12195
+regime_category_counts.Presidential democracy,8855
+regime_category_counts.Royal dictatorship,3156

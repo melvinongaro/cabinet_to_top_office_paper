@@ -1,0 +1,19 @@
+set,quantity,min,max
+"Figure 4 alternatives (13 rows, companion included)",Defence ratio of ratios,0.134755548342888,0.308759381574519
+"Figure 4 alternatives (13 rows, companion included)","Defence ratio of ratios, upper bound",0.250240801573828,0.670021611664384
+"Figure 4 alternatives (13 rows, companion included)",Finance ratio of ratios,1.10320822959248,1.89493957667051
+"Figure 4 alternatives (13 rows, companion included)","Finance ratio of ratios, lower bound",0.420574262345949,0.855941793132791
+"Figure 4 alternatives (13 rows, companion included)",Defence DiD (pp),-5.50245584894075,-1.12377903018648
+"Figure 4 alternatives (13 rows, companion included)",Defence DiD upper bound (pp),-3.30795403078651,-0.31519974559265
+"Figure 4 alternatives (13 rows, companion included)",Finance DiD (pp),1.99938450840699,3.62829617616695
+"Figure 4 alternatives (13 rows, companion included)",Finance DiD lower bound (pp),-1.00240174046946,2.03254431823097
+"Figure 4 alternatives (12 rows, companion excluded)",Defence ratio of ratios,0.134755548342888,0.308759381574519
+"Figure 4 alternatives (12 rows, companion excluded)","Defence ratio of ratios, upper bound",0.250240801573828,0.670021611664384
+"Figure 4 alternatives (12 rows, companion excluded)",Finance ratio of ratios,1.10320822959248,1.89493957667051
+"Figure 4 alternatives (12 rows, companion excluded)","Finance ratio of ratios, lower bound",0.436732662883046,0.855941793132791
+"Figure 4 alternatives (12 rows, companion excluded)",Defence DiD (pp),-5.50245584894075,-1.12377903018648
+"Figure 4 alternatives (12 rows, companion excluded)",Defence DiD upper bound (pp),-3.30795403078651,-0.31519974559265
+"Figure 4 alternatives (12 rows, companion excluded)",Finance DiD (pp),1.99938450840699,3.62829617616695
+"Figure 4 alternatives (12 rows, companion excluded)",Finance DiD lower bound (pp),-0.477139182146562,2.03254431823097
+Figure 4 rows with a pooled H1 term (12 of 14),High vs medium pooled (pp),0.776127401079748,2.01620211748807
+Figure 4 rows with a pooled H1 term (12 of 14),"High vs medium pooled, largest p",0,5.74710057321681e-10

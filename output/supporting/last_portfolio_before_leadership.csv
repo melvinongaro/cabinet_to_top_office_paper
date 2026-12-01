@@ -1,0 +1,15 @@
+dem,group,share_of_leaders,n_leaders,regime
+0,Defense,0.283950617283951,46,Autocracy
+0,Finance,0.0987654320987654,16,Autocracy
+0,Foreign affairs,0.111111111111111,18,Autocracy
+0,Interior,0.123456790123457,20,Autocracy
+0,Low-prestige,0.0679012345679012,11,Autocracy
+0,Other medium-prestige,0.388888888888889,63,Autocracy
+0,"Unclassified (""Other"")",0.0555555555555556,9,Autocracy
+1,Defense,0.0740740740740741,30,Democracy
+1,Finance,0.219753086419753,89,Democracy
+1,Foreign affairs,0.135802469135802,55,Democracy
+1,Interior,0.0592592592592593,24,Democracy
+1,Low-prestige,0.128395061728395,52,Democracy
+1,Other medium-prestige,0.545679012345679,221,Democracy
+1,"Unclassified (""Other"")",0.054320987654321,22,Democracy

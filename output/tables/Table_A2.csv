@@ -1,0 +1,19 @@
+Term,Coefficient,Clustered SE,p
+Intercept,−4.24,0.23,< .001
+Finance,0.93,0.29,.001
+Defence,1.92,0.21,< .001
+Foreign Affairs,0.87,0.26,< .001
+Interior,1.07,0.23,< .001
+Low-prestige,0.37,0.23,.109
+"Unclassified (""Other"")",0.11,0.36,.753
+Democracy,1.26,0.20,< .001
+Finance × Democracy,0.30,0.31,.342
+Defence × Democracy,−1.85,0.30,< .001
+Foreign Affairs × Democracy,−0.05,0.29,.862
+Interior × Democracy,−1.09,0.33,< .001
+Low-prestige × Democracy,−0.41,0.27,.127
+Unclassified × Democracy,−0.24,0.39,.548
+Female,−0.16,0.24,.498
+Prior ministerial years,0.09,0.03,< .001
+Prior portfolio categories,0.08,0.06,.223
+Cabinet size (per 10 full-rank ministers),−0.48,0.11,< .001

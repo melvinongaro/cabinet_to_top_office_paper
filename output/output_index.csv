@@ -1,0 +1,60 @@
+file,label,description
+figures/Figure_1.png,Figure 1,Fifteen-Year Accession Rates by Portfolio Group and Regime at Entry
+figures/Figure_2.png,Figure 2,Adjusted Gap between Each High-Prestige Portfolio and Other Medium-Prestige Portfolios
+figures/Figure_3.png,Figure 3,Portfolio Risk Ratios by Regime Subtype
+figures/Figure_4.png,Figure 4,Regime Contrasts for Finance and Defence across Specifications
+figures/Figure_A1.png,Figure A1,Fifteen-Year Accession Rate for Every WhoGov Portfolio Category
+figures/Figure_A2.png,Figure A2,Portfolio Held in the Last Ministerial Year before First Accession
+tables/Table_1.csv,Table 1,Descriptive Statistics by Regime at Entry
+tables/Table_2.csv,Table 2,Adjusted Gaps and Risk Ratios Relative to Other Medium-Prestige Portfolios
+tables/Table_A1.csv,Table A1,From WhoGov Rows to the Analytic Sample
+tables/Table_A2.csv,Table A2,Logistic Regression of Accession within Fifteen Years (Log-Odds)
+tables/Table_A3.csv,Table A3,Person-Level Model: Gaps and Risk Ratios for Holders of Each High-Prestige Portfolio
+tables/Table_A4.csv,Table A4,Wald Tests of Equal Portfolio Gaps across Regime Subtypes
+supporting/audit_summary.csv,supporting,"Size of the analytic sample and shares quoted in Section 4.5 (item, value)"
+supporting/audit_sample_flow.csv,supporting,Unformatted values of Table A1
+supporting/audit_portfolios_per_person.csv,supporting,Number of persons by number of portfolio categories held (Section 4.2)
+supporting/audit_counts_group_regime.csv,supporting,"Rows, persons and accessions by portfolio group and regime"
+supporting/audit_population_rule_additions.csv,supporting,"Rows added by the population rule relative to the minister flag, by group and regime"
+supporting/audit_population_rule_positions.csv,supporting,Positions added by the population rule (e.g. UK Chancellor of the Exchequer)
+supporting/audit_rotating_rule_check.csv,supporting,Share of years with a leader change in rotating-presidency country-years versus the rest
+supporting/audit_transitions_by_portfolio.csv,supporting,"Accessions by regime at entry and regime at accession, by portfolio group (Section 5.3)"
+supporting/audit_simultaneous_high_prestige.csv,supporting,Person-years and persons holding two or more high-prestige portfolios at once (Section 4.2)
+supporting/audit_countries_entering_after_1966.csv,supporting,Countries whose WhoGov coverage starts after 1966 (Section 4.1)
+supporting/audit_covariate_overlap.csv,supporting,"Quantiles of entry year, cabinet size and prior years by regime (support of the standardization)"
+supporting/audit_cohort_by_regime.csv,supporting,Rows by five-year entry cohort and regime
+supporting/audit_birthyear_by_outcome.csv,supporting,"Share of rows with a known birth year, by regime and outcome"
+supporting/audit_future_leaders_by_country.csv,supporting,"Future leaders in the analytic sample, by country"
+supporting/audit_intro_cases.csv,supporting,WhoGov rows of the two careers used in the introduction
+supporting/desc_group_regime.csv,supporting,Accession rates and 95% intervals by portfolio group and regime (Figure 1)
+supporting/desc_tier_regime.csv,supporting,Accession rates by prestige tier and regime
+supporting/desc_all_portfolios.csv,supporting,Accession rates for every WhoGov portfolio category and regime (Figure A1)
+supporting/desc_overall.csv,supporting,Overall accession rate by regime
+supporting/table1_descriptives.csv,supporting,Unrounded values of Table 1
+supporting/logit_main_coefs.csv,supporting,Coefficients and clustered standard errors of the main model (Table A2)
+supporting/odds_ratios_interactions.csv,supporting,Ratios of odds ratios: exponentiated portfolio x democracy coefficients (Section 4.6)
+supporting/pred_main.csv,supporting,Standardized predicted probabilities by portfolio group and regime
+supporting/gaps_main.csv,supporting,"Adjusted gaps in percentage points with intervals (Table 2, Figure 2)"
+supporting/ratios_main.csv,supporting,Risk ratios and ratios of risk ratios with intervals (Table 2)
+supporting/h1_vs_medium_pp.csv,supporting,"High-prestige versus other medium-prestige portfolios, percentage points (Table 2, last row)"
+supporting/h1_vs_medium_ratios.csv,supporting,"High-prestige versus other medium-prestige portfolios, risk ratios (Table 2, last row)"
+supporting/h1_vs_all_other.csv,supporting,High-prestige versus all other portfolios (Section 5.5)
+supporting/robustness.csv,supporting,"Every specification run, with its status; interpretable == TRUE for the rows plotted in Figure 4; the person-level row gives Table A3"
+supporting/robustness_summary.csv,supporting,Ranges across the specifications of Figure 4 cited in Sections 4.7 and 5.5
+supporting/robustness_flags.csv,supporting,Row-by-row flags behind the sentences of Section 5.5
+supporting/reference_group_categories.csv,supporting,"Categories of the other medium-prestige group: raw and standardized rates (Section 5.5, reference-group specifications)"
+supporting/succession_opportunities.csv,supporting,Leadership changes before and after entry (Sections 5.1 and 6)
+supporting/openings_prior_turnover_coefs.csv,supporting,Coefficients of the leadership-turnover control (Section 5.5)
+supporting/fixed_effects_diagnostics.csv,supporting,"Country fixed effects: countries and rows dropped, reference levels (Section 5.5)"
+supporting/person_level_counts.csv,supporting,Holders and accessions by regime in the person-level model (Table A3)
+supporting/person_level_audit.csv,supporting,Reconciliation of the person-level model with the main sample (Sections 4.7 and 5.3)
+supporting/stage_defence_autocracy.csv,supporting,"Defence risk ratio in autocracies, first versus later portfolios (Section 6)"
+supporting/women_defence_cell.csv,supporting,Holders and accessions of Defence portfolios by gender and regime (Section 5.2)
+supporting/women_defence_cell_decision.csv,supporting,Decision rule for a women x Defence interaction (Section 5.2)
+supporting/subtypes_raw_rates.csv,supporting,Raw accession rates by regime subtype and portfolio group
+supporting/subtypes_model_contrasts.csv,supporting,"Gaps, risk ratios and counts by subtype (Figure 3, Section 5.4)"
+supporting/subtypes_wald_tests.csv,supporting,Wald tests across subtypes with Holm and Bonferroni p-values (Table A4)
+supporting/leaders_prior_minister.csv,supporting,"New leaders with a ministerial spell before accession, by regime (Section 5.3)"
+supporting/last_portfolio_before_leadership.csv,supporting,Share of new leaders by portfolio held in their last ministerial year (Figure A2)
+supporting/model_info.csv,supporting,"Sample sizes of the main, subtype and age models (item, value)"
+supporting/checks.csv,supporting,Result of every check of Section 14 (all must be TRUE)

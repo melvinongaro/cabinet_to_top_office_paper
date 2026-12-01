@@ -1,0 +1,16 @@
+combination,unit,count
+single,person-years,38271
+Defense + Interior,person-years,520
+Defense + Foreign affairs,person-years,103
+Foreign affairs + Interior,person-years,44
+Finance + Foreign affairs,person-years,44
+Finance + Interior,person-years,34
+Defense + Finance,person-years,9
+Defense + Finance + Interior,person-years,2
+two or more at once (any combination),persons,349
+Defense + Interior,persons,236
+Defense + Foreign affairs,persons,46
+Foreign affairs + Interior,persons,26
+Finance + Foreign affairs,persons,23
+Finance + Interior,persons,16
+Defense + Finance,persons,6

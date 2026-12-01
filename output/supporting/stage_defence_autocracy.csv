@@ -1,0 +1,4 @@
+quantity,est,lo,hi,p,n,events,converged,defence_aut_holders_first,defence_aut_accessions_first,defence_aut_holders_later,defence_aut_accessions_later
+"Defence risk ratio, autocracy, first portfolio",9.59780831703672,6.44345292485445,14.2963602846,0,62755,844,TRUE,772,31,293,9
+"Defence risk ratio, autocracy, later portfolios",3.13243312419515,1.44793653056545,6.77663493559562,0.00373003816121398,62755,844,TRUE,772,31,293,9
+Ratio of ratios (first / later),3.06401060661201,1.30136304348189,7.21409835975684,0.0103795962809927,62755,844,TRUE,772,31,293,9

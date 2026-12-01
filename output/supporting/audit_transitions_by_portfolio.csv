@@ -1,0 +1,27 @@
+group,regime_entry,regime_accession,accession_rows,persons
+Other medium-prestige,Autocracy,Autocracy,96,53
+Other medium-prestige,Autocracy,Democracy,37,22
+Other medium-prestige,Democracy,Democracy,344,187
+Finance,Autocracy,Autocracy,14,14
+Finance,Autocracy,Democracy,4,4
+Finance,Democracy,Autocracy,1,1
+Finance,Democracy,Democracy,71,71
+Defense,Autocracy,Autocracy,33,33
+Defense,Autocracy,Democracy,7,7
+Defense,Democracy,Autocracy,1,1
+Defense,Democracy,Democracy,22,22
+Foreign affairs,Autocracy,Autocracy,12,12
+Foreign affairs,Autocracy,Democracy,7,7
+Foreign affairs,Democracy,Autocracy,1,1
+Foreign affairs,Democracy,Democracy,49,49
+Interior,Autocracy,Autocracy,17,17
+Interior,Autocracy,Democracy,5,5
+Interior,Democracy,Autocracy,1,1
+Interior,Democracy,Democracy,21,21
+Low-prestige,Autocracy,Autocracy,13,12
+Low-prestige,Autocracy,Democracy,13,10
+Low-prestige,Democracy,Democracy,51,44
+"Unclassified (""Other"")",Autocracy,Autocracy,5,5
+"Unclassified (""Other"")",Autocracy,Democracy,3,3
+"Unclassified (""Other"")",Democracy,Autocracy,1,1
+"Unclassified (""Other"")",Democracy,Democracy,15,15

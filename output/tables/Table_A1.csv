@@ -1,0 +1,11 @@
+Step,Rows,People,Countries,Accession rows,Future leaders
+"WhoGov individual rows (all positions, all years)","272,402","",177,"",""
+  of which rows without a name (cannot be followed),"3,873","","","",""
+"Person-years in population, not leader that year","200,077","50,042","","",""
+  of which at or after the person's first leadership (dropped),"4,049","","","",""
+Person-portfolio rows (all entry years),"91,657","49,158",177,"1,114",542
+Entry year 1966–2010 (15-year window observable),"64,076","34,599",176,918,460
+Regime known at entry,"63,874","34,514",176,913,457
+Country covered every year of the window,"63,083","33,981",174,909,456
+Window does not overlap a rotating collective presidency,"62,807","33,802",171,844,419
+Gender and cabinet size known (analytic sample),"62,755","33,768",171,844,419

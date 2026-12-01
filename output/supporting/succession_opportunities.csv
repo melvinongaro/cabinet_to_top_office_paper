@@ -1,0 +1,9 @@
+dem,measure,mean,median,share_zero
+Autocracy,changes in 10 years before entry,0.901279599941168,1,0.47471687012796
+Democracy,changes in 10 years before entry,2.18817802503477,2,0.100312934631433
+Autocracy,changes in window (all),1.73069569054273,1,0.274305044859538
+Democracy,changes in window (all),3.30931849791377,3,0.00702364394993046
+Autocracy,"changes in window, own accession not counted",1.72287101044271,1,0.276334755111046
+Democracy,"changes in window, own accession not counted",3.28922114047288,3,0.0079624478442281
+Autocracy,observed transitions in 10 years before entry,8.19644065303721,10,0.060508898367407
+Democracy,observed transitions in 10 years before entry,8.96338664812239,10,0.0351529902642559

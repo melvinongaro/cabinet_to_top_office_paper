@@ -1,0 +1,52 @@
+check,ok
+(a) spec_row() reproduces every main-specification contrast of summarize_spec(),TRUE
+"(b) Figure 1: 14 points, rates/CIs/counts = desc_group_regime.csv",TRUE
+(b) Figure A1: one point per portfolio x regime row of desc_all_portfolios.csv,TRUE
+(b) Figure A1: pooled reference lines = other medium-prestige rates of Figure 1,TRUE
+(b) Figure 2: 8 gaps and CIs = gaps_main.csv,TRUE
+(b) Figure 3: 20 risk ratios and CIs = subtypes_model_contrasts.csv,TRUE
+"(b) robustness.csv: one row per specification run, expected count in each status, no row without a status",TRUE
+"(b) interpretable is TRUE exactly for the specifications plotted in Figure 4 (main, alternatives, companion)",TRUE
+"(b) Figure 4: 14 rows (interpretable == TRUE), in the order of robustness.csv; main first, companion right after the age row",TRUE
+(b) Figure 4: pp contrasts and CIs = robustness.csv (interpretable rows),TRUE
+(b) Figure 4: ratios of risk ratios and CIs = robustness.csv (interpretable rows),TRUE
+(b) reference levels: main-row values = standardized predictions of pred_main.csv,TRUE
+(b) Figure A2: shares and counts = last_portfolio_before_leadership.csv,TRUE
+(c) Table 1: every cell = table1_descriptives.csv rounded,TRUE
+(c) Table 2: point estimates of rows 1-4 = gaps_main.csv and ratios_main.csv rounded,TRUE
+(c) Table 2: last row = h1_vs_medium_pp.csv and h1_vs_medium_ratios.csv rounded,TRUE
+(c) Table 2: significance stars follow the p-values of the regime contrasts,TRUE
+(c) Table A1: rows and accession rows = audit_sample_flow.csv,TRUE
+(c) Table A2: 18 coefficients = logit_main_coefs.csv rounded,TRUE
+(c) Table A4: 24 tests; chi2 and Holm p = subtypes_wald_tests.csv,TRUE
+(c) Table A3: person-level estimates = robustness.csv (person-level row) rounded,TRUE
+(c) Table A3: significance stars follow the p-values of the regime contrast in pp,TRUE
+(d) first and later portfolios partition the main sample,TRUE
+(d) reference variants: full main sample; both models converged,TRUE
+(d) median reference = median of the category predictions in each regime,TRUE
+(d) openings: the own accession is removed from the window count of every accession row,TRUE
+(d) openings (b): full main sample; turnover counts only transitions up to t0,TRUE
+(d) cohorts: no analysed row enters before 1966; flow step = main sample before later rules,TRUE
+(d) person-level audit: future leaders = accessions + dropped + late accessions,TRUE
+"(d) stage model: full main sample, converged, stage cells add up",TRUE
+(d) age: every country kept has birth year for at least 90% of its rows; no missing age in the model,TRUE
+"(d) person-level model: one row per person, converged, indicators match the holdings",TRUE
+(d) companion row: same rows and accessions as the age row,TRUE
+"(d) fixed effects: 36 countries and 11,096 rows dropped; reference level in autocracy higher than in the main model",TRUE
+(d) subtype contrasts: 20 rows; portfolio and reference counts = subtype model data,TRUE
+(d) women x Defence: cell counts add up to all Defence holders; decision follows the 10-accession rule,TRUE
+(d) Holm adjustment over the 24 subtype tests,TRUE
+"(d) fixed effects: 135 of 171 countries kept, 62 with both regimes",TRUE
+"(e) N = 62,755; 844 accessions; 419 future leaders; 33,768 people; 171 countries",TRUE
+(e) 177 countries in WhoGov; 49 of them enter after 1966,TRUE
+"(e) 349 persons held two or more high-prestige portfolios at once, 236 of them Defence and Interior",TRUE
+"(e) person-level model: 33,740 people, 363 accessions; 55 late accessions, 1 future leader dropped",TRUE
+"(e) H2 ratio of ratios 1.29 [0.71, 2.35], p = .41; H3 ratio of ratios 0.16 [0.09, 0.29]",TRUE
+"(e) parliamentary democracies: Defence 6/418, below the reference group's 207/8,343",TRUE
+"(e) subtype contrasts: parliamentary Defence row = 6/418 against 207/8,343",TRUE
+"(f) every colour used in the figures is black, white or grey",TRUE
+"(f) regime coded by shape, fill and line type: filled circle/solid vs hollow triangle/dashed",TRUE
+"(f) six figures written as PNG, named as in the article",TRUE
+"(f) six tables written as CSV, named as in the article; one table object per file",TRUE
+"(f) the output folder holds only PNG figures and CSV tables (and session_info.txt, written last)",TRUE
+(f) every supporting file is documented in SUPPORT_DOC,TRUE

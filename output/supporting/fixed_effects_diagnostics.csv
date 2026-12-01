@@ -1,0 +1,16 @@
+item,value
+note,"glm logit with country dummies; 36 of 171 countries dropped (no accession), 11096 rows dropped"
+max_abs_coef,4.34425721679463
+countries_dropped,36
+rows_dropped,11096
+countries_total,171
+reference_level_autocracy_main,0.00529548234548764
+reference_level_autocracy_fe,0.00995729770613001
+reference_level_democracy_main,0.0183523486357005
+reference_level_democracy_fe,0.0153494223846468
+n_na_coef,0
+converged,TRUE
+countries_kept,135
+countries_kept_by_regime.Autocracy,96
+countries_kept_by_regime.Democracy,101
+countries_with_both_regimes,62
